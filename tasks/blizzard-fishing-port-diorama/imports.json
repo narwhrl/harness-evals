@@ -23,6 +23,17 @@
       "archiveTag": "candidate/blizzard-fishing-port-diorama/pi--gpt-6.3-astra-max",
       "destination": "tasks/blizzard-fishing-port-diorama/solutions/pi--gpt-6.3-astra-max",
       "resultReport": "tasks/blizzard-fishing-port-diorama/solutions/pi--gpt-6.3-astra-max/RESULTS.md"
+    },
+    {
+      "candidateId": "kimi-code-cli--gpt-6.3-astra-max",
+      "baselineMain": "ce9e603d731846c77f375bfe9e5515f052602d10",
+      "inputTree": "a45872f734862125a77573e521752e92fe690720",
+      "sourceRef": "run:../harness-runs/blizzard-fishing-port-diorama/kimi-code-cli--gpt-6.3-astra-max",
+      "sourceCommit": "ff530cdd6d5dae40f21a8f738e28f933a19fdba4",
+      "sourceTree": "39f34b274890530301823c6430c8bf1d9fe4525a",
+      "archiveTag": "candidate/blizzard-fishing-port-diorama/kimi-code-cli--gpt-6.3-astra-max",
+      "destination": "tasks/blizzard-fishing-port-diorama/solutions/kimi-code-cli--gpt-6.3-astra-max",
+      "resultReport": "tasks/blizzard-fishing-port-diorama/solutions/kimi-code-cli--gpt-6.3-astra-max/RESULTS.md"
     }
   ]
 }
