@@ -284,11 +284,31 @@ function collectPublished(siteDir) {
 const EFFORTS = ["minimal", "low", "medium", "high", "xhigh", "max", "ultra"];
 // candidate id 是 <harness-id>--<model-id>[-<effort>]。按 harness id 识别客户端：[harness id, 显示名, logo]。
 const HARNESSES = [
+  ["aider", "Aider", "aider.png"],
+  ["amp", "Amp", "amp-color"],
+  ["antigravity-cli", "Antigravity CLI", "antigravity-color"],
   ["claude-code", "Claude Code", "claudecode-color"],
+  ["cline", "Cline", "cline"],
+  ["codebuddy-code", "CodeBuddy Code", "codebuddy-color"],
   ["codex-cli", "Codex CLI", "codex-color"],
+  ["copilot-cli", "GitHub Copilot CLI", "githubcopilot"],
   ["cursor", "Cursor", "cursor"],
-  ["omp", "oh-my-pi"],
-  ["zcode", "ZCode"],
+  ["droid-cli", "Droid CLI", "factory"],
+  ["gemini-cli", "Gemini CLI", "geminicli-color"],
+  ["goose", "goose", "goose"],
+  ["junie-cli", "Junie CLI", "junie"],
+  ["kilo-code", "Kilo Code", "kilocode"],
+  ["kimi-code-cli", "Kimi Code CLI", "kimi-color"],
+  ["kiro-cli", "Kiro CLI", "kiro-color"],
+  ["mistral-vibe", "Mistral Vibe", "mistral-color"],
+  ["omp", "oh-my-pi", "omp"],
+  ["opencode", "OpenCode", "opencode"],
+  ["openhands", "OpenHands", "openhands-color"],
+  ["pi", "Pi Coding Agent", "pi"],
+  ["qoder-cli", "Qoder CLI", "qoder"],
+  ["qwen-code", "Qwen Code", "qwen-color"],
+  ["trae", "TRAE", "trae"],
+  ["zcode", "ZCode", "zcode"],
 ];
 // 按 model id 首段识别厂商：[首段, 厂商, 品牌名, 品牌与版本号之间的连接符]。
 const VENDORS = [
@@ -349,7 +369,7 @@ const addDays = (key, days) => new Date(Date.parse(`${key}T00:00:00Z`) + days * 
 const weekdayOf = (key) => new Date(`${key}T00:00:00Z`).getUTCDay();
 const weekStart = (key) => addDays(key, -((weekdayOf(key) + 6) % 7));
 
-// harness 与模型 logo 来自 LobeHub lobe-icons（MIT，见 deploy/assets/logos/LICENSE），商标归各自所有者。
+// Logo 来源见 README.md 的 Harnesses 和 Candidate Gallery，商标归各自所有者。
 // 模型 logo 按 model id 首段取；没有 logo 的 harness 和模型用名字首字母。小米 MiMo 的 logo 是两行文字，缩小后认不出，所以不用。
 const MODEL_LOGOS = { claude: "claude-color", deepseek: "deepseek-color", gemini: "gemini-color", glm: "zai", gpt: "openai", grok: "grok", hy4: "hunyuan-color.png", kimi: "kimi-color", minimax: "minimax-color", muse: "muse-color.png", swe: "devin-color" };
 const logoSrc = (name) => `${ASSET_DIR}/logos/${name.includes(".") ? name : `${name}.svg`}`;

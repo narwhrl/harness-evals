@@ -1,6 +1,6 @@
 # Coding Harness Benchmark
 
-This repository compares coding agent harnesses, the clients a model runs in, such as Claude Code, Codex CLI, Cursor, oh-my-pi, and ZCode, under the same task, model, context, permissions, and acceptance criteria. `main` stores shared inputs. Each `harness/<task-id>` branch archives the completed candidates for one task.
+This repository compares [coding agent harnesses](#harnesses), the clients a model runs in, under the same task, model, context, permissions, and acceptance criteria. `main` stores shared inputs. Each `harness/<task-id>` branch archives the completed candidates for one task.
 
 A candidate is one harness × model combination's independent implementation of one task. Hold the model and reasoning effort fixed to compare harnesses; hold the harness fixed to compare models inside it.
 
@@ -43,6 +43,38 @@ harness-evals/                          # repository root; always main
 
 ../harness-runs/<task-id>/<candidate-id>/   # one isolated run folder per harness × model, outside the repository
 ```
+
+## Harnesses
+
+| Logo | Harness | ID | Client |
+| --- | --- | --- | --- |
+| <img src="deploy/assets/logos/aider.png" width="24" alt=""> | [Aider](https://aider.chat/) | `aider` | Terminal pair programmer (`aider`) with a repository map and automatic Git commits. |
+| <img src="deploy/assets/logos/amp-color.svg" width="24" alt=""> | [Amp](https://ampcode.com/docs) | `amp` | Coding agent that routes work across models and can run each thread on a separate machine. |
+| <img src="deploy/assets/logos/antigravity-color.svg" width="24" alt=""> | [Antigravity CLI](https://antigravity.google/product/antigravity-cli/) | `antigravity-cli` | Google’s terminal client (`agy`) for working with multiple Antigravity agents. |
+| <img src="deploy/assets/logos/claudecode-color.svg" width="24" alt=""> | [Claude Code](https://code.claude.com/docs/en/overview) | `claude-code` | Anthropic’s coding agent for the terminal (`claude`), IDE, desktop, and web. |
+| <img src="deploy/assets/logos/cline.svg" width="24" alt=""> | [Cline](https://github.com/cline/cline) | `cline` | Open-source IDE, desktop, and terminal agent (`cline`) with headless execution for CI. |
+| <img src="deploy/assets/logos/codebuddy-color.svg" width="24" alt=""> | [CodeBuddy Code](https://www.codebuddy.ai/docs/cli/quickstart) | `codebuddy-code` | Tencent’s terminal agent (`codebuddy`), also called [WorkBuddy Code CLI](https://www.codebuddy.ai/docs/cli/overview). |
+| <img src="deploy/assets/logos/codex-color.svg" width="24" alt=""> | [Codex CLI](https://github.com/openai/codex) | `codex-cli` | OpenAI’s local terminal agent (`codex`). |
+| <img src="deploy/assets/logos/githubcopilot.svg" width="24" alt=""> | [GitHub Copilot CLI](https://github.com/github/copilot-cli) | `copilot-cli` | GitHub’s terminal coding agent (`copilot`) for interactive and scripted tasks. |
+| <img src="deploy/assets/logos/cursor.svg" width="24" alt=""> | [Cursor](https://cursor.com/blog/2-0) | `cursor` | Code editor with a workspace for running multiple agents in parallel. |
+| <img src="deploy/assets/logos/factory.svg" width="24" alt=""> | [Droid CLI](https://docs.factory.com/droid-cli/overview) | `droid-cli` | Factory’s terminal agent (`droid`) with multi-agent missions and `droid exec` for automation. |
+| <img src="deploy/assets/logos/geminicli-color.svg" width="24" alt=""> | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | `gemini-cli` | Google’s terminal agent (`gemini`) maintained for enterprise Gemini Code Assist workflows. |
+| <img src="deploy/assets/logos/goose.svg" width="24" alt=""> | [goose](https://github.com/aaif-goose/goose) | `goose` | Desktop and terminal agent (`goose`) that runs local models or connects to hosted providers. |
+| <img src="deploy/assets/logos/junie.svg" width="24" alt=""> | [Junie CLI](https://www.jetbrains.com/help/junie/get-started-with-junie.html) | `junie-cli` | JetBrains’ terminal agent (`junie`) for editing projects and running code. |
+| <img src="deploy/assets/logos/kilocode.svg" width="24" alt=""> | [Kilo Code](https://github.com/Kilo-Org/kilocode) | `kilo-code` | Coding agent for VS Code, JetBrains IDEs, and the terminal (`kilo`) with mid-task model switching. |
+| <img src="deploy/assets/logos/kimi-color.svg" width="24" alt=""> | [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) | `kimi-code-cli` | Moonshot AI’s terminal agent (`kimi`) for file edits, shell commands, and web lookups. |
+| <img src="deploy/assets/logos/kiro-color.svg" width="24" alt=""> | [Kiro CLI](https://kiro.dev/docs/cli/) | `kiro-cli` | Terminal client (`kiro-cli`) with headless runs and editor integration over ACP. |
+| <img src="deploy/assets/logos/mistral-color.svg" width="24" alt=""> | [Mistral Vibe](https://github.com/mistralai/mistral-vibe) | `mistral-vibe` | Mistral’s open-source terminal agent (`vibe`) that asks for approval before risky actions. |
+| <img src="deploy/assets/logos/omp.svg" width="24" alt=""> | [oh-my-pi](https://github.com/can1357/oh-my-pi) | `omp` | Stencil Labs’ fork of Pi (`omp`) with built-in language server and debugger tools. |
+| <img src="deploy/assets/logos/opencode.svg" width="24" alt=""> | [OpenCode](https://opencode.ai/docs/) | `opencode` | Open-source coding agent available in the terminal (`opencode`), on desktop, and on the web. |
+| <img src="deploy/assets/logos/openhands-color.svg" width="24" alt=""> | [OpenHands](https://docs.openhands.dev/openhands/usage/agent-canvas/agent-profiles) | `openhands` | The built-in OpenHands agent in Agent Canvas. For an external agent, use that agent’s ID. |
+| <img src="deploy/assets/logos/pi.svg" width="24" alt=""> | [Pi Coding Agent](https://pi.dev/) | `pi` | Earendil’s terminal agent (`pi`), customizable with extensions, skills, and prompt templates. |
+| <img src="deploy/assets/logos/qoder.svg" width="24" alt=""> | [Qoder CLI](https://docs.qoder.com/cli/installation) | `qoder-cli` | Qoder’s terminal client (`qoder`) for interactive project sessions and task automation. |
+| <img src="deploy/assets/logos/qwen-color.svg" width="24" alt=""> | [Qwen Code](https://github.com/QwenLM/qwen-code) | `qwen-code` | Open-source coding agent (`qwen`) with support for local models and multiple provider APIs. |
+| <img src="deploy/assets/logos/trae.svg" width="24" alt=""> | [TRAE](https://docs.trae.ai/ide/built-in-agent) | `trae` | TRAE’s built-in IDE agent for planning, implementing, and refactoring projects. |
+| <img src="deploy/assets/logos/zcode.svg" width="24" alt=""> | [ZCode](https://zcode.z.ai/en/docs/welcome) | `zcode` | Z.ai’s desktop environment for planning, coding, and reviewing changes. |
+
+The gallery uses [@lobehub/icons-static-svg 1.97.0](https://www.npmjs.com/package/@lobehub/icons-static-svg/v/1.97.0) ([MIT](deploy/assets/logos/LICENSE)) for harness icons, except for the [Aider touch icon](https://aider.chat/assets/icons/apple-touch-icon.png), [Factory favicon](https://factory.com/favicon.svg), [oh-my-pi favicon](https://omp.sh/favicon.svg), and the SVG mark from the [ZCode site header](https://zcode.z.ai/en). All marks belong to their respective owners.
 
 ## Candidate IDs
 
@@ -151,7 +183,7 @@ Every pushed task branch is built once and published to two hosts with the same 
   - All harnesses (`#harnesses`): every harness's models and their candidates.
   - Per task (`#<task-id>`): all of that task's candidates, grouped by harness, share one stage, so you can compare them.
 
-  A model with candidates at several reasoning efforts gets a switch between them. Completion dates come from the candidate tags' commit dates. Harness and model logos come from `@lobehub/icons-static-svg` 1.97.0 (MIT, `deploy/assets/logos/`), except the Hunyuan and Muse PNGs; the marks belong to their owners. Harnesses without a logo show their initial. Fonts are self-hosted OFL faces in `deploy/assets/fonts/`. The Chinese heading face is a subset covering only the characters in `deploy/build.mjs`, so new heading text needs a regenerated subset.
+  A model with candidates at several reasoning efforts gets a switch between them. Completion dates come from the candidate tags' commit dates. The gallery serves [harness icons](#harnesses) and model logos from `deploy/assets/logos/`. Model logos come from `@lobehub/icons-static-svg` 1.97.0 except for the Hunyuan and Muse PNGs. Fonts are self-hosted OFL faces in `deploy/assets/fonts/`. The Chinese heading face is a subset covering only the characters in `deploy/build.mjs`, so new heading text needs a regenerated subset.
 
 ### Publish or Update
 
