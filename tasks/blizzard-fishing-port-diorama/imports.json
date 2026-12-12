@@ -12,6 +12,17 @@
       "archiveTag": "candidate/blizzard-fishing-port-diorama/codex-cli--gpt-6.3-astra-max",
       "destination": "tasks/blizzard-fishing-port-diorama/solutions/codex-cli--gpt-6.3-astra-max",
       "resultReport": "tasks/blizzard-fishing-port-diorama/solutions/codex-cli--gpt-6.3-astra-max/RESULTS.md"
+    },
+    {
+      "candidateId": "pi--gpt-6.3-astra-max",
+      "baselineMain": "ce9e603d731846c77f375bfe9e5515f052602d10",
+      "inputTree": "a45872f734862125a77573e521752e92fe690720",
+      "sourceRef": "run:../harness-runs/blizzard-fishing-port-diorama/pi--gpt-6.3-astra-max",
+      "sourceCommit": "dfa00719787784bd86ea56e99534abcbc77af06f",
+      "sourceTree": "c61cf6cbd83af554bb1b9704f0e8d4e192fc43ea",
+      "archiveTag": "candidate/blizzard-fishing-port-diorama/pi--gpt-6.3-astra-max",
+      "destination": "tasks/blizzard-fishing-port-diorama/solutions/pi--gpt-6.3-astra-max",
+      "resultReport": "tasks/blizzard-fishing-port-diorama/solutions/pi--gpt-6.3-astra-max/RESULTS.md"
     }
   ]
 }
