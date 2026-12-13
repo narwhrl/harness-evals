@@ -56,6 +56,17 @@
       "archiveTag": "candidate/blizzard-fishing-port-diorama/omp--gpt-6.3-astra-max",
       "destination": "tasks/blizzard-fishing-port-diorama/solutions/omp--gpt-6.3-astra-max",
       "resultReport": "tasks/blizzard-fishing-port-diorama/solutions/omp--gpt-6.3-astra-max/RESULTS.md"
+    },
+    {
+      "candidateId": "zcode--gpt-6.3-astra-max",
+      "baselineMain": "ce9e603d731846c77f375bfe9e5515f052602d10",
+      "inputTree": "a45872f734862125a77573e521752e92fe690720",
+      "sourceRef": "run:../harness-runs/blizzard-fishing-port-diorama/zcode--gpt-6.3-astra-max",
+      "sourceCommit": "0f326723c28607fe28653547d12f0867ef9fcde2",
+      "sourceTree": "a103481b1492df24c4bab5c609b7cc9273d5ca7a",
+      "archiveTag": "candidate/blizzard-fishing-port-diorama/zcode--gpt-6.3-astra-max",
+      "destination": "tasks/blizzard-fishing-port-diorama/solutions/zcode--gpt-6.3-astra-max",
+      "resultReport": "tasks/blizzard-fishing-port-diorama/solutions/zcode--gpt-6.3-astra-max/RESULTS.md"
     }
   ]
 }
